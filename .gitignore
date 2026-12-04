@@ -1,0 +1,14 @@
+.venv/
+work/
+output/
+inbox/
+.env
+__pycache__/
+*.py[cod]
+*.tmp.*
+
+# Client-specific campaign configs & media assets (engine-only repo)
+campaigns/*.yaml
+!campaigns/_default.yaml
+assets/logos/
+assets/music/

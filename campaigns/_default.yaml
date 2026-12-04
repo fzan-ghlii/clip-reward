@@ -1,0 +1,59 @@
+name: default
+language: en
+duration:
+  min_sec: 25
+  max_sec: 75
+video:
+  resolution: "1080x1920"
+  fps: 30
+  layout: crop916          # crop916 | fitblur | split
+  face_follow: true
+  region_facecam: bottom_right
+  encoder: libx264         # libx264 | h264_amf
+  fast_gpu: false
+  crf: 20
+  preset: veryfast
+pacing:
+  remove_silence: true
+  remove_fillers: true
+  min_silence_sec: 0.45
+  silence_db: -35.0
+  padding_sec: 0.08
+hook_text:
+  enabled: true
+  font: Anton
+  size: 64
+  primary_color: "#FFFFFF"
+  highlight_color: "#FF2D2D"
+  duration_sec: 0          # 0 = sepanjang klip
+  safe_top_pct: 0.11
+caption:
+  enabled: true
+  font: Anton
+  size: 72
+  primary_color: "#FFFFFF"
+  highlight_color: "#FFE600"
+  outline_color: "#000000"
+  outline: 5.0
+  uppercase: true
+  max_lines: 2
+  safe_bottom_pct: 0.18
+audio:
+  mode: normal             # normal | music_1pct
+  original_volume: 1.0     # 0.01 otomatis untuk music_1pct
+  loudness_target: -14.0
+  bgm_path: ""
+  bgm_volume: 0.06
+  ducking: true
+  campaign_track_path: ""
+  campaign_track_volume: 1.0
+watermark:
+  enabled: false
+  path: ""
+  position: top_right      # top_left | top_right | bottom_left | bottom_right | center
+  scale: 0.16
+  opacity: 0.85
+compliance:
+  required_hashtags: []
+  required_mentions: []
+  banned_words: []
